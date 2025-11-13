@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoMovil</title>
+  <link rel="shortcut icon" href="/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" style="text-decoration: none; color: white;">
+      <h1 class="logo">
+        <img src="/logo.png" alt="TecnoMovil Logo" class="logo-img">
+        TecnoMovil
+      </h1>
+    </a>
+    <button id="btn-carrito" class="icono-carrito">
+      <p class="ver-carrito">Ver carrito</p> 🛒
+    </button>
+  </header>
+    <section>
+        <nav>
+            <ul class="navegacion">
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/terminosCondiciones.html">Términos y condiciones</a></li>
+                <li><a href="/formularioArrepentimiento.html">Formulario de Arrepentimiento</a></li>
+                <li><a href="/contacto.html">Contacto y Ubicación</a></li>
+            </ul>
+        </nav>
+    </section>
+
+  <div id="modal-carrito" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar">&times;</span>
+      <h2>🛒 Carrito de Compras</h2>
+      <ul id="lista-carrito"></ul>
+      <div class="total-carrito">
+        <p>Total:</p>
+        <span id="total">$0</span>
+      </div>
+      <div class="acciones">
+        <button id="vaciar-carrito">Vaciar carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+        <h1>Términos y Condiciones de Uso de TecnoMovil</h1>
+
+        <p>Bienvenido a TecnoMovil. Lea atentamente los siguientes Términos y Condiciones ("Términos") antes de utilizar nuestro sitio web [Dirección de tu sitio web] (el "Sitio") y los servicios ofrecidos.</p>
+
+        <p>Al acceder o utilizar el Sitio, usted ("Usuario") acepta estar sujeto a estos Términos. Si no está de acuerdo con la totalidad de los Términos, no debe utilizar el Sitio.</p>
+
+        <section>
+            <h2>1. Objeto del Servicio</h2>
+            <p>TecnoMovil proporciona una plataforma en línea para la comercialización de equipos de telefonía móvil, dispositivos electrónicos, accesorios (en adelante, los "Productos") y, eventualmente, la prestación de servicios de soporte y reparación técnica (en adelante, los "Servicios").</p>
+        </section>
+
+        <section>
+            <h2>2. Capacidad Legal</h2>
+            <p>El Sitio y los Servicios solo están disponibles para personas que tengan capacidad legal para contratar (mayores de 18 años). Los menores de edad solo podrán utilizar el Sitio bajo la supervisión de un padre o tutor legal.</p>
+        </section>
+
+        <section>
+            <h2>3. Cuentas de Usuario</h2>
+            <ul>
+                <li>Para realizar compras o acceder a ciertos Servicios, es posible que el Usuario deba registrarse creando una cuenta.</li>
+                <li>El Usuario es el único responsable de la veracidad y exactitud de los datos proporcionados y de mantener la confidencialidad de su contraseña.</li>
+                <li>TecnoMovil no se hace responsable por el uso no autorizado de la cuenta del Usuario.</li>
+                <li>El Usuario se compromete a notificar a TecnoMovil de forma inmediata sobre cualquier uso no autorizado de su cuenta.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Proceso de Compra y Precios</h2>
+            <ul>
+                <li><strong>Publicación:</strong> Todas las descripciones de Productos y Servicios se proporcionan de buena fe. Las imágenes son de carácter ilustrativo.</li>
+                <li><strong>Precios:</strong> Los precios de los Productos y Servicios están expresados en [Moneda Local, ej: Pesos Argentinos (ARS)] e incluyen los impuestos aplicables (como el IVA), salvo que se indique lo contrario.</li>
+                <li><strong>Disponibilidad:</strong> Todas las órdenes de compra están sujetas a la disponibilidad de stock. TecnoMovil se reserva el derecho de cancelar un pedido si el Producto no está disponible, en cuyo caso se procederá al reembolso total del dinero pagado por el Usuario.</li>
+                <li><strong>Pago:</strong> Los métodos de pago aceptados se detallarán en el proceso de <em>checkout</em> (caja). TecnoMovil utiliza pasarelas de pago seguras de terceros. TecnoMovil no almacena datos sensibles de tarjetas de crédito.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. Envíos y Entregas</h2>
+            <ul>
+                <li>Los costos de envío se detallarán durante el proceso de compra y serán a cargo del Usuario, salvo que se indique una promoción de "envío gratuito".</li>
+                <li>Los plazos de entrega son estimados y pueden variar por motivos de logística o fuerza mayor.</li>
+                <li>La responsabilidad sobre el Producto se transfiere al Usuario en el momento de la entrega en el domicilio indicado.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. Política de Devoluciones y Garantías</h2>
+            <ul>
+                <li><strong>Derecho de Arrepentimiento:</strong> Conforme a la legislación de [País/Región, ej: Defensa del Consumidor de Argentina], el Usuario tiene derecho a revocar la aceptación de la compra dentro de los [ej: 10 (diez)] días corridos contados a partir de la fecha de entrega del Producto, sin necesidad de justificación. El Producto debe ser devuelto en perfectas condiciones, sin uso y con su embalaje original. Los costos de devolución correrán por cuenta de [Definir si es de TecnoMovil o del Usuario].</li>
+                <li><strong>Garantía Legal:</strong> Todos los Productos nuevos gozan de la garantía legal provista por el fabricante o importador. El plazo y las condiciones de la garantía se detallan en la documentación de cada Producto.</li>
+                <li><strong>Productos Defectuosos:</strong> Si un Producto presenta fallas de fábrica, el Usuario deberá contactar a TecnoMovil dentro del plazo de garantía para gestionar la reparación o el reemplazo según corresponda.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7. Servicios de Soporte Técnico y Reparación (Opcional)</h2>
+            <ul>
+                <li><strong>Diagnóstico:</strong> Para los Servicios de reparación, TecnoMovil realizará un diagnóstico inicial. Este diagnóstico puede tener un costo, el cual será informado al Usuario.</li>
+                <li><strong>Presupuesto:</strong> Se presentará un presupuesto detallado al Usuario. La reparación no comenzará sin la aprobación explícita del Usuario.</li>
+                <li><strong>Garantía de Reparación:</strong> Las reparaciones realizadas por TecnoMovil tendrán una garantía de [ej: 90 (noventa)] días sobre el componente reemplazado y la mano de obra asociada. Esta garantía no cubre fallas nuevas o daños causados por el mal uso del dispositivo por parte del Usuario.</li>
+                <li><strong>Equipos Abandonados:</strong> Si un equipo no es retirado por el Usuario dentro de los [ej: 180 (ciento ochenta)] días posteriores a la notificación de finalización del servicio, TecnoMovil podrá disponer del mismo para cubrir los costos de reparación y almacenamiento.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>8. Propiedad Intelectual</h2>
+            <ul>
+                <li>El logotipo de TecnoMovil, las marcas comerciales, el contenido del Sitio (textos, gráficos, código) son propiedad exclusiva de TecnoMovil o sus licenciantes.</li>
+                <li>Está prohibida la reproducción, distribución o modificación de cualquier contenido del Sitio sin la autorización expresa de TecnoMovil.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>9. Limitación de Responsabilidad</h2>
+            <ul>
+                <li>TecnoMovil no garantiza la disponibilidad ininterrumpida del Sitio y no será responsable por fallas del sistema, virus informáticos o cualquier otro daño que pueda sufrir el Usuario como resultado del uso del Sitio.</li>
+                <li>La responsabilidad de TecnoMovil por los Productos vendidos se limita al monto pagado por el Usuario por dicho Producto.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>10. Modificación de los Términos</h2>
+            <p>TecnoMovil se reserva el derecho de modificar estos Términos en cualquier momento. Las modificaciones entrarán en vigor en el momento de su publicación en el Sitio. Se recomienda al Usuario revisar los Términos periódicamente.</p>
+        </section>
+
+        <section>
+            <h2>11. Ley Aplicable y Jurisdicción</h2>
+            <p>Estos Términos se regirán e interpretarán de acuerdo con las leyes de [País, ej: la República Argentina]. Cualquier controversia derivada de estos Términos será sometida a la jurisdicción de los tribunales ordinarios de [Ciudad y Provincia, ej: la Ciudad de Córdoba, Provincia de Córdoba].</p>
+        </section>
+
+        <section>
+            <h2>12. Contacto</h2>
+            <p>Para cualquier duda o consulta sobre estos Términos y Condiciones, puede contactarnos a:</p>
+            <ul>
+                <li><strong>Email:</strong> contacto@tecnomovil.com</li>
+                <li><strong>Teléfono:</strong> +54 9 11 1234 5678</li>
+                <li><strong>Dirección:</strong> Calle Falsa 123, Ciudad Autónoma de Buenos Aires, Argentina</li>
+            </ul>
+        </section>
+
+    </main>
+
+ <footer>
+    <div class="padre">
+    <div class="div1">
+        <h3>Servicio al Cliente</h3>
+        <a href="/index.html">Home</a><br>
+        <a href="/terminosCondiciones.html">Términos y Condiciones</a><br>
+        <a href="/formularioArrepentimiento.html">Formulario de Arrepentimiento</a><br>
+        <a href="https://www.argentina.gob.ar/economia/industria-y-comercio/defensadelconsumidor">Defensa del Consumidor</a><br>
+    </div>
+    <div class="div2">
+        <a href="https://www.facebook.com/"><img src="/facebook.png" alt="Facebook"></a><br>
+        <a href="https://www.tiktok.com/"><img src="/tiktok.png" alt="TikTok"></a><br>
+        <a href="https://www.instagram.com/"><img src="/instagram.png" alt="Instagram"></a><br>
+    </div>
+    <div class="div3">
+        <h3>Atención al Cliente</h3>
+        <p>Teléfono: +54 9 11 1234 5678</p>
+        <p>Email: contacto@tecnomovil.com</p>
+        <p>Dirección: Calle Falsa 123, Ciudad Autónoma de Buenos Aires, Argentina</p>
+    </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

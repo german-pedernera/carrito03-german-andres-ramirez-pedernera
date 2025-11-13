@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoMovil</title>
+  <link rel="shortcut icon" href="/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">
+      <img src="/logo.png" alt="TecnoMovil Logo" class="logo-img">
+      TecnoMovil
+    </h1>
+    <button id="btn-carrito" class="icono-carrito">
+      <p class="ver-carrito">Ver carrito</p> 🛒
+    </button>
+  </header>
+
+  <section>
+    <nav>
+        <ul class="navegacion">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/terminosCondiciones.html">Términos y condiciones</a></li>
+            <li><a href="/formularioArrepentimiento.html">Formulario de Arrepentimiento</a></li>
+            <li><a href="/contacto.html">Contacto y Ubicación</a></li>
+        </ul>
+    </nav>
+  </section>
+
+  <main>
+    <div class="introduccion">
+    <h2>Tienda Online de Celulares - Compra los Mejores Teléfonos al Mejor Precio</h2>
+    <p>Samsung, Xiaomi, Motorola, infinix, iPhone, y más. Nuestro catálogo cuenta con modelos de última generación, garantía y envío seguro a todo el país. <br>
+    ¿Por qué elegirnos? Porque combinamos precios competitivos con promociones exclusivas diseñadas para que encuentres el celular perfecto para ti.</p>
+    </div>
+    <!-- Sección de productos -->
+    <section id="productos" class="productos"></section>
+  </main>
+
+  <!-- Modal del carrito -->
+  <div id="modal-carrito" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar">&times;</span>
+      <h2>🛒 Carrito de Compras</h2>
+      <ul id="lista-carrito"></ul>
+      <div class="total-carrito">
+        <p>Total:</p>
+        <span id="total">$0</span>
+      </div>
+      <div class="acciones">
+        <button id="vaciar-carrito">Vaciar carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- pregunta frecuentes acordionadas -->
+   <section class="Preguntas-Frecuentes">
+  <h2>📞 Preguntas Frecuentes</h2>
+
+  <details>
+    <summary>¿Los celulares son nuevos y originales?</summary>
+    <p>Sí, todos nuestros equipos son 100% nuevos, originales y cuentan con garantía oficial del fabricante. Trabajamos con proveedores certificados y marcas reconocidas como Samsung, Motorola y Xiaomi.</p>
+  </details>
+
+  <details>
+    <summary>¿Qué garantía tienen los productos?</summary>
+    <p>Todos los celulares incluyen garantía oficial por 12 meses. Además, brindamos asistencia técnica gratuita durante los primeros 30 días para resolver cualquier duda o inconveniente.</p>
+  </details>
+
+  <details>
+    <summary>¿Hacen envíos a todo el país?</summary>
+    <p>Realizamos envíos seguros a todo el país a través de correo certificado. Recibirás un número de seguimiento para conocer el estado de tu pedido en todo momento.</p>
+  </details>
+
+  <details>
+    <summary>¿Puedo pagar en cuotas o con tarjeta?</summary>
+    <p>Claro que sí. Aceptamos todas las tarjetas de crédito y débito, y ofrecemos financiación en hasta 12 cuotas sin interés en productos seleccionados.</p>
+  </details>
+
+  <details>
+    <summary>¿Qué pasa si el producto no cumple mis expectativas?</summary>
+    <p>Podés solicitar un cambio o devolución dentro de los primeros 7 días hábiles. Nuestra prioridad es tu satisfacción y confianza al comprar en TecnoMovil.</p>
+  </details>
+</section>
+
+
+  <footer>
+    <div class="padre">
+    <div class="div1">
+        <h3>Servicio al Cliente</h3>
+        <a href="/index.html">Home</a><br>
+        <a href="/terminosCondiciones.html">Términos y Condiciones</a><br>
+        <a href="/formularioArrepentimiento.html">Formulario de Arrepentimiento</a><br>
+        <a href="https://www.argentina.gob.ar/economia/industria-y-comercio/defensadelconsumidor">Defensa del Consumidor</a><br>
+    </div>
+    <div class="div2">
+        <a href="https://www.facebook.com/"><img src="/facebook.png" alt="Facebook"></a><br>
+        <a href="https://www.tiktok.com/"><img src="/tiktok.png" alt="TikTok"></a><br>
+        <a href="https://www.instagram.com/"><img src="/instagram.png" alt="Instagram"></a><br>
+    </div>
+    <div class="div3">
+        <h3>Atención al Cliente</h3>
+        <p>Teléfono: +54 9 11 1234 5678</p>
+        <p>Email: contacto@tecnomovil.com</p>
+        <p>Dirección: Calle Falsa 123, Ciudad Autónoma de Buenos Aires, Argentina</p>
+    </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

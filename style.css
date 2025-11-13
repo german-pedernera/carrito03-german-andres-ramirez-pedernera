@@ -1,0 +1,592 @@
+/* German Andres Ramirez pedernera
+DNI 32559315
+Email: pederneragerman@gmail.com
+cel: +54 9 11 69534244*/
+
+
+
+
+/* --- Estilos Generales del Carrito --- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0; /* Quita el margen por defecto del body */
+  padding: 0; /* Quita el margen/padding por defecto del navegador */
+  background-color: #f4f4f4; /* Un gris clarito para el fondo del navegador*/
+  color: #333; /* Color de texto principal */
+}
+
+/* --- Estilos del Header (Logo y Carrito) --- */
+header {
+  background-color: #2b7a78; /* El color verde de tu CSS original */
+  color: white; 
+  padding: 15px 30px; /* Espaciado alrededor */
+  display: flex; /* Usamos flexbox para alinear logo y carrito */
+  justify-content: space-between; /* Pone el logo a la izq y el carrito a la der */
+  align-items: center; /* Centra verticalmente */
+  flex-wrap: wrap; /* Por si no cabe en móviles */
+}
+
+/* Estilo para el enlace del logo */
+header a {
+  text-decoration: none; /* Quita el subrayado */
+  color: white; /* Color blanco */
+}
+
+.logo { /* Estilo del texto del logo */
+  font-size: 28px; /* Tamaño grande para el logo */
+  font-weight: bold; /* Negrita */
+  display: flex; /* Flex para alinear imagen y texto */
+  align-items: center; /* Centrar verticalmente */
+  gap: 10px; /* Espacio entre la imagen y el texto */
+  margin: 0; /* Quitar margen por defecto del h1 */
+}
+
+.logo-img { /* Estilo de la imagen del logo */
+  width: 50px; /* Tamaño de la imagen del logo */
+  height: 50px; /* Tamaño de la imagen del logo */
+}
+
+.icono-carrito {  /* Estilo del botón del carrito */
+  background-color: #3aafa9; /* Un verde más claro para el botón */
+  color: white; /* Color del ícono y texto */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados */
+  padding: 10px 15px; /* Espaciado dentro del botón */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+  display: flex; /* Flex para alinear ícono y texto */
+  align-items: center; /* Centrar verticalmente */
+  gap: 8px;/* Espacio entre el ícono y el texto */
+  font-size: 16px; /* Tamaño de fuente */
+}
+
+.icono-carrito:hover {
+  background-color: #17252a; /* Oscuro al pasar el mouse */
+}
+
+.ver-carrito {
+  margin: 0; /* Quita el margen por defecto del p */
+  font-size: 14px; /* Tamaño de fuente más pequeño */
+}
+
+/* --- Barra de Navegación --- */
+section nav {
+  background-color: #17252a;/* Un color oscuro para la barra de navegación */
+  padding: 10px 0;/* Espaciado arriba y abajo */
+  text-align: center; /* Centra los enlaces */
+  color: white; /* Color del texto */
+}
+nav ul.navegacion {/* Estilo de la lista de navegación */
+  list-style: none; /* Quita los puntos de la lista */
+  padding: 0; /* Quita el padding por defecto */
+  margin: 0; /* Quita el margen por defecto */
+  display: flex; /* Usamos flexbox para los enlaces */
+  justify-content: center; /* Centra los enlaces */
+  flex-wrap: wrap; /* Para que se ajuste en móviles */
+  gap: 30px; /* Espacio entre los enlaces */
+}
+
+nav ul.navegacion a { /* Estilo de los enlaces de navegación */
+  color: white; /* Color blanco para los enlaces */
+  text-decoration: none;/* Quita el subrayado */
+  font-weight: bold; /* Negrita */
+  padding: 5px 10px; /* Espaciado dentro del enlace */
+  border-radius: 4px; /* Bordes redondeados */
+  transition: background-color 0.3s; /* Efecto suave al pasar el mouse */
+}
+
+nav ul.navegacion a:hover {
+  background-color: #3aafa9; /* Fondo verde al pasar el mouse */
+}
+
+
+/* --- Estilos del Main (Contenido principal) --- */
+main {
+  max-width: 1200px; /* Centra el contenido en la página */
+  margin: 20px auto; /* 20px arriba/abajo, auto a los lados */
+  padding: 0 20px; /* Espaciado a los lados */
+}
+
+.introduccion {
+  text-align: center; /* Centra el texto */
+  padding: 20px; /* Espaciado alrededor */
+  background-color: white; /* Fondo blanco */
+  border-radius: 8px; /* Bordes redondeados */
+  margin-bottom: 30px; /* Espacio abajo */
+}
+
+/* --- Estilos de los Productos (Las "Tarjetas") --- */
+.productos {
+  display: grid;
+  /* Usamos grid para las columnas. 
+    Esto crea columnas de 250px que se ajustan solas 
+  */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Mínimo 220px, máximo 1fr */
+  gap: 20px; /* Espacio entre las tarjetas */
+}
+
+.producto {
+  background-color: white; /* Fondo blanco para cada tarjeta */
+  border: 1px solid #ddd; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombrita simple */
+  padding: 15px; /* Espaciado interno */
+  text-align: center; /* Centra el texto */
+}
+
+.producto img {
+  width: 100%; /* Ancho completo de la tarjeta */
+  height: 200px; /* Alto fijo para las imágenes */
+  object-fit: contain; /* Para que la imagen no se estire */
+  margin-bottom: 10px;
+}
+
+.producto h3 {
+  font-size: 18px; /* Tamaño del título */
+  margin: 10px 0; /* Espacio arriba y abajo */
+}
+
+.producto p {
+  font-size: 16px; /* Tamaño del precio */
+  font-weight: bold; /* Negrita */
+  color: #2b7a78; /* Color principal */
+  margin: 10px 0; /* Espacio arriba y abajo */
+}
+
+.producto button {
+  background-color: #3aafa9; /* Color verde del botón */
+  color: white; /* Color del texto */
+  border: none; /* Sin borde */
+  padding: 10px; /* Espaciado dentro del botón */
+  border-radius: 5px; /* Bordes redondeados */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+  width: 100%; /* Botón de ancho completo */
+}
+
+.producto button:hover {
+  background-color: #2b7a78; /* Más oscuro al pasar el mouse */
+}
+
+/* --- Estilos del Modal (El carrito que aparece) --- */
+.modal {
+  display: none; /* Oculto hasta que se hace clic */
+  position: fixed; /* Se queda fijo en la pantalla */
+  z-index: 100; /* Por encima de todo */
+  top: 0; /* Arriba */
+  right: 0; /* A la derecha */
+  width: 100%; /* Ancho completo */
+  height: 100%; /* Alto completo */
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo negro transparente */
+  
+  /* Para alinear la cajita blanca a la derecha */
+  justify-content: flex-end;
+  /* align-items: flex-start;  (No lo pongo para que use el 'display: flex' del JS) */
+}
+
+.modal-contenido {
+  background-color: white; /* Fondo blanco */
+  width: 350px; /* Ancho fijo */
+  padding: 20px; /* Espaciado interno */
+  border-radius: 8px; /* Bordes redondeados */
+  margin-top: 80px; /* Para que baje del header */
+  margin-right: 20px; /* Espacio a la derecha */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Sombra */
+  max-height: 80%; /* Alto máximo */
+  overflow-y: auto; /* Scroll si hay muchos productos */
+}
+
+.cerrar {
+  float: right; /* A la derecha */
+  font-size: 28px; /* Tamaño de fuente */
+  font-weight: bold; /* Negrita */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+.cerrar:hover {
+  color: red; /* Cambia a rojo al pasar el mouse */
+}
+
+#lista-carrito {
+  list-style: none; /* Sin viñetas */
+  padding: 0; /* Quita el padding por defecto */
+  margin-top: 30px; /* Espacio para el botón cerrar */
+}
+
+#lista-carrito li {
+  display: flex; /* Flex para alinear texto y botón */
+  justify-content: space-between; /* Espacio entre texto y botón */
+  align-items: center; /* Centra verticalmente */
+  padding: 10px 0; /* Espacio arriba y abajo */
+  border-bottom: 1px solid #eee; /* Línea divisoria */
+}
+
+.info-producto strong {
+  font-size: 16px; /* Tamaño de fuente */
+}
+
+.precio {
+  font-size: 14px; /* Tamaño de fuente */
+  color: #555; /* Color del texto */
+}
+
+.eliminar-btn {
+  background-color: #dc3545; /* Rojo */
+  color: white; /* Color del texto */
+  border: none; /* Sin borde */
+  border-radius: 4px; /* Bordes redondeados */
+  padding: 5px 10px; /* Espaciado dentro del botón */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+.total-carrito {
+  display: flex; /* Flex para alinear texto */
+  justify-content: space-between; /* Espacio entre elementos */
+  font-size: 20px; /* Tamaño grande */
+  font-weight: bold; /* Negrita */
+  margin-top: 20px; /* Espacio arriba */
+  padding-top: 10px; /* Espacio arriba */
+  border-top: 2px solid #2b7a78;
+}
+
+#vaciar-carrito {
+  background-color: #ffc107; /* Amarillo */
+  color: #333; /* Color del texto */
+  border: none; /* Sin borde */
+  width: 100%; /* Ancho completo */
+  padding: 10px; /* Espaciado dentro del botón */
+  border-radius: 5px; /* Bordes redondeados */
+  margin-top: 15px; /* Espacio arriba */
+  font-weight: bold; /* Negrita */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+#vaciar-carrito:hover {
+  background-color: #e0a800; /* Más oscuro al pasar el mouse */
+}
+
+/* --- Página: Formulario de Arrepentimiento --- */
+.form-container {
+  background-color: white; /* Fondo blanco */
+  padding: 30px; /* Espaciado interno */
+  border-radius: 8px; /* Bordes redondeados */
+  max-width: 600px; /* Ancho máximo */
+  margin: 20px auto; /* Centrado horizontal */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+.form-container h1 {
+  text-align: center; /* Centra el título */
+}
+
+.intro-text {
+  text-align: center; /* Centra el texto */
+  font-style: italic; /* Cursiva */
+  color: #666; /* Color gris */
+  margin-bottom: 25px; /* Espacio abajo */
+}
+
+.form-group {
+  margin-bottom: 20px; /* Espacio entre campos */
+}
+
+.form-group label {
+  display: block; /* Para que el input se vaya abajo */
+  margin-bottom: 5px; /* Espacio abajo */
+  font-weight: bold; /* Negrita */
+}
+
+.form-group input[type="text"], /* Estilos para los inputs y textarea */
+.form-group input[type="email"], /* Input de email */
+.form-group input[type="tel"], /* Input de teléfono */
+.form-group textarea {
+  width: 100%; /* Ancho completo */
+  padding: 12px; /* Espaciado interno */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 5px; /* Bordes redondeados */
+  /* Para que el padding no haga la caja más ancha */
+  box-sizing: border-box; /* Incluye el padding y borde en el ancho total */
+}
+
+.form-group textarea {
+  min-height: 120px; /* Alto mínimo para la caja de texto */
+  resize: vertical; /* Para que el usuario pueda agrandarla */
+}
+
+.submit-btn {
+  background-color: #dc3545; /* Rojo, es de arrepentimiento */
+  color: white; /* Color del texto */
+  width: 100%; /* Ancho completo */
+  padding: 12px; /* Espaciado interno */
+  border: none; /* Sin borde */
+  border-radius: 5px; /* Bordes redondeados */
+  font-size: 16px; /* Tamaño de fuente */
+  font-weight: bold; /* Negrita */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+.submit-btn:hover {
+  background-color: #c82333; /* Más oscuro al pasar el mouse */
+}
+
+
+/* --- Página: Términos y Condiciones --- */
+/* (Reutilizo los estilos del formulario para esta caja) */
+main.container {
+  background-color: white; /* Fondo blanco */
+  padding: 30px; /* Espaciado interno */
+  border-radius: 8px; /* Bordes redondeados */
+  max-width: 800px; /* Más ancho para leer */
+  margin: 20px auto; /* Centrado horizontal */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+main.container h1 {
+  text-align: center; /* Centra el título */
+}
+
+main.container h2 {
+  border-bottom: 1px solid #eee; /* Borde inferior */
+  padding-bottom: 5px;  /* Espacio abajo */
+  margin-top: 30px; /* Espacio arriba */
+  margin-bottom: 15px; /* Espacio abajo */
+  color: #2b7a78; /* Color principal */
+}
+
+main.container ul {
+  line-height: 1.6; /* Más espacio entre líneas */
+}
+
+.warning {
+  background-color: #fff3cd; /* Un amarillo de alerta */
+  border: 1px solid #ffeeba;  /* Borde amarillo */
+  border-radius: 5px; /* Bordes redondeados */
+  margin: 20px 0; /* Espacio arriba y abajo */
+  padding: 15px;  /* Espaciado interno */
+}
+
+
+/* --- Sección: Preguntas Frecuentes (Acordeón) --- */
+.Preguntas-Frecuentes {
+  max-width: 800px; /* Ancho máximo */
+  margin: 40px auto; /* Centrado horizontal */
+}
+
+.Preguntas-Frecuentes h2 {
+  text-align: center; /* Centra el título */
+  margin-bottom: 20px; /* Espacio abajo */
+}
+
+.Preguntas-Frecuentes details {
+  background-color: white;  /* Fondo blanco */
+  border: 1px solid #ddd;  /* Borde gris claro */
+  border-radius: 5px; /* Bordes redondeados */
+  margin-bottom: 10px; /* Espacio abajo */
+}
+
+.Preguntas-Frecuentes summary {
+  padding: 15px;  /* Espaciado interno */
+  font-weight: bold;  /* Negrita */
+  cursor: pointer;  /* Cambia el cursor al pasar el mouse */
+  color: #2b7a78; /* Color principal */
+}
+
+.Preguntas-Frecuentes p {
+  padding: 0 15px 15px 15px;  /* Espaciado interno */
+  margin: 0;  /* Quita el margen por defecto */
+  line-height: 1.5; /* Más espacio entre líneas */
+  color: #555;  /* Color del texto */
+}
+
+/* Efecto simple al abrir */
+details[open] summary {
+  background-color: #f9f9f9;  /* Fondo más claro cuando está abierto */
+}
+
+
+/* --- Estilos del Footer --- */
+footer {
+  background-color: #17252a; /* Un color oscuro para el footer */
+  color: #f4f4f4; /* Color claro para el texto */
+  padding: 40px 20px; /* Espaciado alrededor */
+  margin-top: 40px; /* Espacio arriba */
+}
+
+.padre {
+  display: flex;  /* Usamos flexbox para las columnas */
+  flex-wrap: wrap; /* Para que se apilen en móviles */
+  justify-content: space-between; /* Espacio entre columnas */
+  max-width: 1200px;  /* Centra el contenido */
+  margin: 0 auto; /* Centrado horizontal */
+}
+
+/* flex-basis para las columnas.
+  Les doy un ancho base y permito que crezcan.
+*/
+.div1, .div2, .div3 {
+  flex-basis: 300px; /* Ancho base de cada columna */
+  flex-grow: 1; /* Permite que crezcan si hay espacio */
+  padding: 10px; /* Espaciado interno */
+}
+
+footer h3 {
+  font-size: 18px;  /* Tamaño del título */
+  color: white; /* Color blanco */
+  border-bottom: 2px solid #3aafa9; /* Borde con el color de acento */
+  padding-bottom: 10px; /* Espacio abajo */
+}
+
+footer a {
+  color: #f4f4f4; /* Color claro para los enlaces */
+  text-decoration: none;  /* Quita el subrayado */
+  display: block; /* Un link por línea */
+  margin-bottom: 8px; /* Espacio abajo */
+}
+
+footer a:hover {
+  color: #3aafa9; /* Color de acento al pasar el mouse */
+  text-decoration: underline; /* Subrayado al pasar el mouse */
+}
+
+footer p {
+  font-size: 14px; /* Tamaño del texto */
+  line-height: 1.6; /* Más espacio entre líneas */
+}
+
+/* Columna de redes sociales */
+.div2 {
+  text-align: center; /* Centra el contenido */
+}
+.div2 a {
+  display: inline-block; /* Para que estén en línea */
+  margin: 0 10px; /* Espacio entre los iconos */
+}
+
+.div2 img {
+  width: 40px;  /* Tamaño de los iconos ancho */
+  height: 40px; /* Tamaño de los iconos alto */
+  transition: transform 0.2s; /* Efecto simple */
+}
+
+.div2 img:hover {
+  transform: scale(1.1);  /* Agranda un poco al pasar el mouse */
+}
+
+
+/* --- Página de Contacto --- */
+/* Contenedor principal de la página de contacto */
+.contact-page-container {
+  display: grid;  /* Usamos grid para el layout */
+  /* En pantallas grandes: 2 columnas */
+  grid-template-columns: 1.2fr 1fr;   /* Proporciones de las columnas */
+  gap: 30px;  /* Espacio entre las columnas */
+  margin: 30px auto;  /* Centrado horizontal */ 
+  max-width: 1200px;  /* Ancho máximo */
+  padding: 0 20px;  /* Espaciado a los lados */ 
+}
+
+/* Estilo para las dos "cajas" */
+.contact-form-box,
+.contact-info-box {
+  background-color: white;  /* Fondo blanco */
+  padding: 30px;  /* Espaciado interno */
+  border-radius: 8px;   /* Bordes redondeados */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);    /* Sombra suave */
+}
+
+.contact-page-container h2 {
+  color: #2b7a78; /* Color principal */
+  margin-top: 0;  /* Quita el margen superior */
+  border-bottom: 2px solid #f4f4f4; /* Línea inferior */
+  padding-bottom: 10px; /* Espacio abajo */
+}
+
+/* Reutilizamos los estilos .form-group y .submit-btn 
+  que ya creamos para el formulario de arrepentimiento.
+  ¡Solo cambiamos el color del botón!
+*/
+.contact-submit-btn {
+  width: 100%;  /* Ancho completo */
+  padding: 15px;  /* Espaciado interno */
+  background-color: #3aafa9; /* Color verde de tu marca */
+  color: white; /* Color del texto */
+  border: none; /* Sin borde */
+  border-radius: 6px; /* Bordes redondeados */
+  font-size: 16px;  /* Tamaño de fuente */
+  font-weight: 700; /* Negrita */
+  cursor: pointer;  /* Cambia el cursor al pasar el mouse */
+  transition: background-color 0.3s ease; /* Efecto suave */
+}
+
+.contact-submit-btn:hover {
+  background-color: #2b7a78; /* Más oscuro */
+}
+
+/* Lista de información de contacto (tel, email, etc.) */
+.contact-info-list {
+  list-style: none; /* Quita los puntos */
+  padding: 0; /* Quita el padding */
+  margin-top: 20px; /* Espacio arriba */
+}
+
+.contact-info-list li {
+  display: flex;  /* Flex para alinear icono y texto */
+  align-items: center;  /* Centra verticalmente */
+  gap: 15px; /* Espacio entre el icono y el texto */
+  margin-bottom: 20px;  /* Espacio abajo */
+  font-size: 16px;  /* Tamaño de fuente */
+}
+
+.contact-info-list li i {
+  font-size: 20px;  /* Tamaño del icono */
+  color: #2b7a78; /* Color principal */
+  width: 25px; /* Ancho fijo para alinear los iconos */
+  text-align: center; /* Centra el icono */
+}
+
+/* Estilos para el mapa de Google */
+.map-container {
+  width: 100%;  /* Ancho completo */
+  border-radius: 8px; /* Bordes redondeados */
+  overflow: hidden; /* Para que el iframe respete los bordes redondeados */
+  border: 1px solid #ddd; /* Borde gris claro */
+}
+
+.map-container iframe {
+  width: 100%;  /* Ancho completo */
+  height: 450px;  /* Alto fijo */
+  border: 0;  /* Sin borde */
+}
+
+
+/* --- Estilos Responsivos (Para Celulares) --- */
+@media (max-width: 992px) {
+  .contact-page-container {
+    /* 1 sola columna en tablets y móviles */
+    grid-template-columns: 1fr; /* 1 columna */
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column; /* Apila el logo y el carrito */
+    gap: 15px;  /* Espacio entre logo y carrito */
+    text-align: center; /* Centra el texto */
+  }
+
+  .padre {
+    flex-direction: column; /* Apila las columnas del footer */
+    align-items: center; /* Centra horizontalmente */
+    text-align: center; /* Centra el texto */
+  }
+}
+
+@media (max-width: 480px) {
+  /* En celulares chicos, 1 sola columna de productos */
+  .productos {
+    grid-template-columns: 1fr; /* 1 columna 1fr es igual a 100% */
+  }
+
+  .modal-contenido {
+    width: 90%; /* Ancho casi completo en móviles */
+    margin: 80px auto 0 auto; /* Centrado horizontal */
+  }
+}

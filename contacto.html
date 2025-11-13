@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoMovil</title>
+  <link rel="shortcut icon" href="/logo.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  </head>
+<body>
+
+  <header>
+    <a href="index.html" class="enlace-logo">
+      <h1 class="logo">
+        <img src="/logo.png" alt="TecnoMovil Logo" class="logo-img">
+        TecnoMovil
+      </h1>
+    </a>
+    <button id="btn-carrito" class="icono-carrito">
+      <p class="ver-carrito">Ver carrito</p> 🛒
+    </button>
+  </header>
+  
+    <section class="barra-navegacion">
+        <nav>
+            <ul class="navegacion">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="terminosCondiciones.html">Términos y condiciones</a></li>
+                <li><a href="formularioArrepentimiento.html">Formulario de Arrepentimiento</a></li>
+                <li><a href="contacto.html">Contacto y Ubicación</a></li>
+            </ul>
+        </nav>
+    </section>
+
+  <div id="modal-carrito" class="modal">
+    <div class="modal-contenido">
+      <span class="cerrar">×</span>
+      <h2>🛒 Carrito de Compras</h2>
+      <ul id="lista-carrito"></ul>
+      <div class="total-carrito">
+        <p>Total:</p>
+        <span id="total">$0</span>
+      </div>
+      <div class="acciones">
+        <button id="vaciar-carrito">Vaciar carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div style="text-align: center; margin: 20px;">
+      <h1>Contacto y Ubicación</h1>
+      <p style="font-size: 18px; color: #555;">¡Estamos aquí para ayudarte!</p>
+    </div>
+
+    <div class="contact-page-container">
+
+      <div class="contact-form-box">
+        <h2>Envíanos un Mensaje</h2>
+        <form action="https://formsubmit.co/pederneragerman@gmail.com" method="POST">
+          
+          <div class="form-group">
+            <label for="nombre">Nombre y Apellido:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej: German Pedernera" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu consulta aquí..." required></textarea>
+          </div>
+
+          <button type="submit" class="contact-submit-btn">Enviar Consulta</button>
+        </form>
+      </div>
+
+      <div class="contact-info-box">
+        
+        <h2>Donde Encontrarnos</h2>
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.99846311652!2d-58.3745236841209!3d-34.60419346505809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccacf11f0473b%3A0x2f3e361413247c4c!2sPlaza%20de%20Mayo!5e0!3m2!1ses-419!2sar!4v1678888888888" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <h2 style="margin-top: 30px;">Nuestra Información</h2>
+        <ul class="contact-info-list">
+          <li>
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Dirección:</strong><br>
+              Calle Falsa 123, CABA, Argentina
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Teléfono / WhatsApp:</strong><br>
+              +54 9 11 1234 5678
+            </div>
+          </li>
+          </ul>
+
+      </div>
+
+    </div>
+  </main>
+
+ <footer>
+    <div class="padre">
+    <div class="div1">
+        <h3>Servicio al Cliente</h3>
+        <a href="/index.html">Home</a><br>
+        <a href="/terminosCondiciones.html">Términos y Condiciones</a><br>
+        <a href="/formularioArrepentimiento.html">Formulario de Arrepentimiento</a><br>
+        <a href="https://www.argentina.gob.ar/economia/industria-y-comercio/defensadelconsumidor">Defensa del Consumidor</a><br>
+    </div>
+    <div class="div2">
+        <a href="https://www.facebook.com/"><img src="/facebook.png" alt="Facebook"></a><br>
+        <a href="https://www.tiktok.com/"><img src="/tiktok.png" alt="TikTok"></a><br>
+        <a href="https://www.instagram.com/"><img src="/instagram.png" alt="Instagram"></a><br>
+    </div>
+    <div class="div3">
+        <h3>Atención al Cliente</h3>
+        <p>Teléfono: +54 9 11 1234 5678</p>
+        <p>Email: contacto@tecnomovil.com</p>
+        <p>Dirección: Calle Falsa 123, Ciudad Autónoma de Buenos Aires, Argentina</p>
+    </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
